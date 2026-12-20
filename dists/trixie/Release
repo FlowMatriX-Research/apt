@@ -1,0 +1,28 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Sun, 20 Dec 2026 22:45:59 +0000
+Description: FlowMatriX OS packages
+Label: FlowMatriX OS
+Origin: FlowMatriX
+Suite: trixie
+MD5Sum:
+ ed9a53b4be412651beaac0e949af68de            32734 main/binary-amd64/Packages
+ edc60bd514c3e367675893bff5e5628e             8871 main/binary-amd64/Packages.gz
+ a15525e06c2e186049f58eed2c487759             7916 main/binary-amd64/Packages.xz
+ 4f6bb34cd305c8ce1bdd45d725ca2d01               87 main/binary-amd64/Release
+SHA1:
+ c2205917fdcfeb27a18e2cc19a051335f27cc90e            32734 main/binary-amd64/Packages
+ 2c9be7e34a6b60f0e0771e2ef9ee4caf6d89f999             8871 main/binary-amd64/Packages.gz
+ 458cf7bfba9abca5513cd3d6221e60bf3f34ba52             7916 main/binary-amd64/Packages.xz
+ 99571a89daea3751873eb2a73e2f5d2201d8ae38               87 main/binary-amd64/Release
+SHA256:
+ 26275e70c6a4ecd6ebedd3806a548444ccf7113bf0352451d8fa1eb253cd20a3            32734 main/binary-amd64/Packages
+ 1a0b987a94a286c2baa76922451c988b155cf6bd73299dcee7580abf67301430             8871 main/binary-amd64/Packages.gz
+ 2c92d66a07a81ceabae5d2503a630d72d38978b08501d5812a6ced7f9eccf5d4             7916 main/binary-amd64/Packages.xz
+ 0c6c62cf7dd9d0b272e2a0cf0fb4ae6101f4ffa5609f2489852e01a9bfdc5a00               87 main/binary-amd64/Release
+SHA512:
+ ab58ac7e5e494e1e0f183e18cb74c3f1b54e86976f5fbada1a223d9d38e40dc917e746b7d53e9d33bdb64f01132f76b0a52032afd0ae6eb7e3601fb53146af99            32734 main/binary-amd64/Packages
+ 68e6d8f9c8e123a2c8a02d58826114a487357cf502e439ceca7797f1d69f65e8d0c22ce423a75f25ee0aa874134d089b63483b026659aa11db742ed4f727eb75             8871 main/binary-amd64/Packages.gz
+ dba0485d70190ab6333c4e2cf0bd2b0db1b5353e4439563f43e3af9b21d1dbdd3d28d42c9a4b2ecbba5e92c3e56eec0b7960af8cd2651dee42d35c79d4fa10a0             7916 main/binary-amd64/Packages.xz
+ df039060aacc92cc722678d143d17184b779a6da742a2f8ea82d3fa398bad3d1e1e4bfdefe903a04ffaeb1f786f78381c8350e6c0f319491a8451179db49ab23               87 main/binary-amd64/Release
