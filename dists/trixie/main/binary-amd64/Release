@@ -1,0 +1,5 @@
+Origin: FlowMatriX
+Label: FlowMatriX
+Suite: trixie
+Component: main
+Architecture: amd64

@@ -1,0 +1,877 @@
+Package: flowmatrix-ai
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 320
+Depends: flowmatrix-runtime (= 0.1.202701011640), flowmatrix-gateway (= 0.1.202701011640), flowmatrix-signals (= 0.1.202701011640), ca-certificates, systemd
+Filename: pool/main/f/flowmatrix-ai/flowmatrix-ai_0.1.202701011640_amd64.deb
+Size: 96592
+MD5sum: 6084f274c7391c77d3b360fe005577e8
+SHA1: c3592b28f72b4156a8bae3080ed6894fa009595c
+SHA256: 2e7ecd4ffd1fb91233f4f43dc1f0d04beaddf049be73d397ca36ae6145a75598
+SHA512: 924ff30e1bb55bfbb45791ce86b4b9267884d7c226bd5e6113fc40d4b79c46283c4ad9a34e49f75d27d9431f21629314fa5b64acc16a5b737b05447d9c807f5d
+Description: FlowMatriX OS : assistant IA
+ Service fmx-ai : seul programme qui tient la clé DeepSeek du coffre et qui appelle ce fournisseur. Éteint tant que le trader ne l'active pas, dépense plafonnée par jour. Sous son propre compte Linux, sans accès aux comptes de trading ni aux ordres. Ouvre seulement deux sockets Unix, aucun port réseau.
+
+Package: flowmatrix-ai
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 320
+Depends: flowmatrix-runtime (= 0.1.202701011941), flowmatrix-gateway (= 0.1.202701011941), flowmatrix-signals (= 0.1.202701011941), ca-certificates, systemd
+Filename: pool/main/f/flowmatrix-ai/flowmatrix-ai_0.1.202701011941_amd64.deb
+Size: 96596
+MD5sum: 74517f5344ffe7bfbaca8ae7636705ca
+SHA1: 7a90e7e3efda4f043a66eabafc51c6ffea955d7b
+SHA256: a9eb95016a4184346347d05ab5bf95bc68157a4f246e1b42a002fa1a18ad562f
+SHA512: 094add10f5cc17a9e18c17e2df28f07ca4e3288e064229f3f9f9ffd59becd46cf537b996f4c34ec0167f6672f7b17e9b4d2c9cf0948898b17a9412109a4aa941
+Description: FlowMatriX OS : assistant IA
+ Service fmx-ai : seul programme qui tient la clé DeepSeek du coffre et qui appelle ce fournisseur. Éteint tant que le trader ne l'active pas, dépense plafonnée par jour. Sous son propre compte Linux, sans accès aux comptes de trading ni aux ordres. Ouvre seulement deux sockets Unix, aucun port réseau.
+
+Package: flowmatrix-ai
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 320
+Depends: flowmatrix-runtime (= 0.1.202701021300), flowmatrix-gateway (= 0.1.202701021300), flowmatrix-signals (= 0.1.202701021300), ca-certificates, systemd
+Filename: pool/main/f/flowmatrix-ai/flowmatrix-ai_0.1.202701021300_amd64.deb
+Size: 96598
+MD5sum: 4dcddca21b67ebb9a870608bb6369da7
+SHA1: b101dc2c798c30c4cb7cb9183e62c8ba89a00c71
+SHA256: 0544e383199eb5149156ab0bcb40f21557b4548626247fa93e6509632d3636e6
+SHA512: 01f411eb5d087391de1e11b9dddec301a395f83c2c3ec2c24652b079291d9af4e369a39df5c63ea42ca62ba3d1579b35dd81ef09a58a5a49463ea2128019c2fe
+Description: FlowMatriX OS : assistant IA
+ Service fmx-ai : seul programme qui tient la clé DeepSeek du coffre et qui appelle ce fournisseur. Éteint tant que le trader ne l'active pas, dépense plafonnée par jour. Sous son propre compte Linux, sans accès aux comptes de trading ni aux ordres. Ouvre seulement deux sockets Unix, aucun port réseau.
+
+Package: flowmatrix-boot
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 916
+Depends: plymouth, initramfs-tools, dpkg
+Filename: pool/main/f/flowmatrix-boot/flowmatrix-boot_0.1.202701011640_all.deb
+Size: 496858
+MD5sum: 396bc20c858c6ddc230be4ee37f67ddb
+SHA1: b6c1aabbfb812990c1f4e90b94a702586e17c5a3
+SHA256: 348fd482f5955c2600d072d8956e35884bdd6a479c59ffc65972b994da2c045d
+SHA512: 1fdbabcce4c8104da8dc7be4a6a16b4920f35ffc1833ff941a1059f69266d9475a5a677d2bbc894bf785c71c58a912d16f653695e97727452e3677c0d43ed5fe
+Description: FlowMatriX OS : menu de démarrage et écran de chargement
+ Thème du menu GRUB, écran de chargement et de déverrouillage du disque (Plymouth), en français ou en anglais selon la langue du système.
+
+Package: flowmatrix-boot
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 916
+Depends: plymouth, initramfs-tools, dpkg
+Filename: pool/main/f/flowmatrix-boot/flowmatrix-boot_0.1.202701011941_all.deb
+Size: 496860
+MD5sum: 1394b102fe83d5f03fdcd32e50e780ba
+SHA1: c5d0405ecd655133509e7fc47d231a6c8c18ff97
+SHA256: 9bae26bce34c061a025a03251dc82f9fd893e8fc843771219642f9c7261706f5
+SHA512: a9b875171641b72ab03b63b51bd72ed05f958e24d4d68264f7a1f52c6d462b71e397939e8b244b5f20a076b5a079526bd21bfe87fb2a790e0ac48f54f8c9d3a7
+Description: FlowMatriX OS : menu de démarrage et écran de chargement
+ Thème du menu GRUB, écran de chargement et de déverrouillage du disque (Plymouth), en français ou en anglais selon la langue du système.
+
+Package: flowmatrix-boot
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 916
+Depends: plymouth, initramfs-tools, dpkg
+Filename: pool/main/f/flowmatrix-boot/flowmatrix-boot_0.1.202701021300_all.deb
+Size: 496858
+MD5sum: 550be21b1c440110f081c585d47cd8d4
+SHA1: 8055fc722e73d525c25c14892215ef509881c851
+SHA256: b360caaf158abce40f4828580fe568169f73134147ea4ae5150a14980e8ffd6f
+SHA512: b0ecc394db8822f6adaffcb0e4f12231330a0cd4e760ec71536da74a490146644db74c888647b364f784c7ba5f96fab588ce56851235a13b656d1d085968ca3a
+Description: FlowMatriX OS : menu de démarrage et écran de chargement
+ Thème du menu GRUB, écran de chargement et de déverrouillage du disque (Plymouth), en français ou en anglais selon la langue du système.
+
+Package: flowmatrix-cli
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 144
+Depends: flowmatrix-runtime (= 0.1.202701011640)
+Recommends: flowmatrix-gateway
+Filename: pool/main/f/flowmatrix-cli/flowmatrix-cli_0.1.202701011640_amd64.deb
+Size: 47980
+MD5sum: 588745f7f52661a3f1e4fe377de59b4d
+SHA1: 7f8c8be765943c9077ee795cbcb620294e7c2164
+SHA256: 91a7c29d04031c2f679990b797f0fbafa36d311331da8a0f6d1526dab0a56baf
+SHA512: 1d20004d1ae791b7b0451304a91308cf6745aef546dfc044d139c7ddec3e3ad7435691156d2f964fa39283b8f533ec9bb5917657d394ef2f82409df95d339fda
+Description: FlowMatriX OS : outil en ligne de commande fmx
+ Commande fmx : interroge et pilote la passerelle FlowMatriX.
+
+Package: flowmatrix-cli
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 144
+Depends: flowmatrix-runtime (= 0.1.202701011941)
+Recommends: flowmatrix-gateway
+Filename: pool/main/f/flowmatrix-cli/flowmatrix-cli_0.1.202701011941_amd64.deb
+Size: 47984
+MD5sum: ace1f3e9621e1c062a5a7f709e5357c0
+SHA1: ac4e989458f07314213eb144d79813f10faaf00b
+SHA256: 40b17bd6417db77b907afe46cf27aeedde22c0376c70952eaed389c7475b3e9f
+SHA512: a5b903e537026795f821921b26e126b934cfa4674ff918ecf25ac48e325fbc0d76cd4f5eb40b8b608648415daecdd9c98bad793525eb458a55d4812b35f898ff
+Description: FlowMatriX OS : outil en ligne de commande fmx
+ Commande fmx : interroge et pilote la passerelle FlowMatriX.
+
+Package: flowmatrix-cli
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 144
+Depends: flowmatrix-runtime (= 0.1.202701021300)
+Recommends: flowmatrix-gateway
+Filename: pool/main/f/flowmatrix-cli/flowmatrix-cli_0.1.202701021300_amd64.deb
+Size: 47980
+MD5sum: abbf7e1dbe61eda4dfa4f6fe74fa787a
+SHA1: 578e36ce94d418fb08ca67249626df4a920666eb
+SHA256: 1ee44601e9b6c1efe7c421fb40f07c8ec7846cba9aa4067c6aec4385d84e0f0f
+SHA512: 7dd90fdcd75637fd783a8edfaa0718c76f2038a6fd9af07864df5a1f5bc9e9eceea40a7409008ae78425cb2b1646a24af3e37c95c02ffcf2031764d10621a3eb
+Description: FlowMatriX OS : outil en ligne de commande fmx
+ Commande fmx : interroge et pilote la passerelle FlowMatriX.
+
+Package: flowmatrix-connector-ouinex
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 264
+Depends: flowmatrix-runtime (= 0.1.202701011640), flowmatrix-gateway (= 0.1.202701011640)
+Filename: pool/main/f/flowmatrix-connector-ouinex/flowmatrix-connector-ouinex_0.1.202701011640_amd64.deb
+Size: 93790
+MD5sum: 66a60e72f295c1352f79924d117db4f6
+SHA1: 5718bd3f788b6b61f26f977ca49c717ad1201e04
+SHA256: 48641137a70ce2891ec53979b220260a6a45a0933ac524e18a33022acd51adad
+SHA512: 8141e84f3354f12bcc86cc3fce72225b149bf9b9be5f33abba6b4ad10487d786050103449e8474a5096c1620898fa93ef7d53c753662d1b174e1bedf81cd7ecd
+Description: FlowMatriX OS : connecteur Ouinex (prix publics, compte en lecture seule)
+ Prix, carnets et bougies publics d'Ouinex sans clé ; solde et positions en lecture seule avec une clé du coffre. Aucun ordre. Un processus par connexion, chacun sous son propre compte Linux, lancé seulement quand le trader la connecte.
+
+Package: flowmatrix-connector-ouinex
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 264
+Depends: flowmatrix-runtime (= 0.1.202701011941), flowmatrix-gateway (= 0.1.202701011941)
+Filename: pool/main/f/flowmatrix-connector-ouinex/flowmatrix-connector-ouinex_0.1.202701011941_amd64.deb
+Size: 93780
+MD5sum: 5efeae60e39e4daedc1590fa9f7c93cf
+SHA1: 8804d2e495734d431a5e7452cb14a9878fca76e8
+SHA256: ab737bd4593e46e3a4a910b67f28ad41459c963a30f66323c57cdd6b03e5e0f4
+SHA512: b841d9781984f46317c5ac42467960f330b01d4ab41c3dc0346c8dd4d941f4318400956bbd5bd41a58d12be441ef9a667f2542e9d87efb82b41a4d5ebbc3d939
+Description: FlowMatriX OS : connecteur Ouinex (prix publics, compte en lecture seule)
+ Prix, carnets et bougies publics d'Ouinex sans clé ; solde et positions en lecture seule avec une clé du coffre. Aucun ordre. Un processus par connexion, chacun sous son propre compte Linux, lancé seulement quand le trader la connecte.
+
+Package: flowmatrix-connector-ouinex
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 264
+Depends: flowmatrix-runtime (= 0.1.202701021300), flowmatrix-gateway (= 0.1.202701021300)
+Filename: pool/main/f/flowmatrix-connector-ouinex/flowmatrix-connector-ouinex_0.1.202701021300_amd64.deb
+Size: 93784
+MD5sum: 351a5d10d51195876f03840256bf7e04
+SHA1: 7aa44d936ed5c5883de086b4edde1bdb6388ee3d
+SHA256: d94aeaebd457d4456ebe699540c10c00b0a836990cde77be7fe7b72c340f0104
+SHA512: 5dd9a46a8f7d0f91432226b378158ef8e7b59b563117c6a185bb73a661ef6ef930a2b1a621799be689dc9847a135f2a0d735708498f993c766fb1bc0a6ee9ec9
+Description: FlowMatriX OS : connecteur Ouinex (prix publics, compte en lecture seule)
+ Prix, carnets et bougies publics d'Ouinex sans clé ; solde et positions en lecture seule avec une clé du coffre. Aucun ordre. Un processus par connexion, chacun sous son propre compte Linux, lancé seulement quand le trader la connecte.
+
+Package: flowmatrix-depot
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/f/flowmatrix-depot/flowmatrix-depot_0.1.202701011640_all.deb
+Size: 1812
+MD5sum: b2123321c48675f1fbf6e7f1e72adb66
+SHA1: 806603ac6f5b279784cfcc22dc3acfe692a23224
+SHA256: 6b6c2ca5246fd91e6e3d30e470615e1fdb5c02b5cddda7df5b6d0224971ddb22
+SHA512: 0f490f7f0724495ad01e1a56122ef3ebb88a3cd7dce82d6d314b373b2d5bfa2f77914ca03462fe47a8656ab897cfd9dcd609b7467fc1bf438290902cf5505378
+Description: FlowMatriX OS : dépôt APT signé des paquets FlowMatriX
+ Clé publique de signature et adresse du dépôt https://flowmatrix-research.github.io/apt/. Ce dépôt ne peut fournir que des paquets flowmatrix-*.
+
+Package: flowmatrix-depot
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/f/flowmatrix-depot/flowmatrix-depot_0.1.202701011941_all.deb
+Size: 1814
+MD5sum: 42e1de4d68100c3108374c70d9176773
+SHA1: 8d33ae07bbeec5771b3d784a9f85e24c86190c4d
+SHA256: fc0571f8156ac5b7b20a46675c7b7947b83495cc44ccb9e026b9eeb860091ca6
+SHA512: 8aa14320ea9cff47aca586e4ce7f1305349a671aa7f22311539454c532c04529297dd6b51d25874130fc693225e31f22226029e77fc982e7ba25882ca9c50ff1
+Description: FlowMatriX OS : dépôt APT signé des paquets FlowMatriX
+ Clé publique de signature et adresse du dépôt https://flowmatrix-research.github.io/apt/. Ce dépôt ne peut fournir que des paquets flowmatrix-*.
+
+Package: flowmatrix-depot
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: apt
+Filename: pool/main/f/flowmatrix-depot/flowmatrix-depot_0.1.202701021300_all.deb
+Size: 1812
+MD5sum: ee3602de4a599ad688dd089017d42169
+SHA1: 4536a060cdb5c63b0c3864385cf59950f2ec2656
+SHA256: fd8128b1fabc0fc098a00065cb757312b9eac7248894fea252f0067e3c6d9484
+SHA512: 84ca670e2917c2ba52a894952d9bef30ce3c39a27577082a686b23539ba0486c39a91c46e817b919af1fce947e4e4807d55be5b8c9fd0b1dce1f05eed86a0abd
+Description: FlowMatriX OS : dépôt APT signé des paquets FlowMatriX
+ Clé publique de signature et adresse du dépôt https://flowmatrix-research.github.io/apt/. Ce dépôt ne peut fournir que des paquets flowmatrix-*.
+
+Package: flowmatrix-dom
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 23160
+Depends: flowmatrix-runtime (= 0.1.202701011640), libfontconfig1, libx11-6, libxext6, libxi6, libxrandr2, libxcursor1, libice6, libsm6
+Recommends: flowmatrix-gateway, xwayland, libgl1
+Filename: pool/main/f/flowmatrix-dom/flowmatrix-dom_0.1.202701011640_amd64.deb
+Size: 8400584
+MD5sum: d2915b9b4dab020f8c22bc242f747129
+SHA1: fad351abb875bcc0a12654e975cbe64fb482a72c
+SHA256: a6c81431c0341beee8c2f778d4c464beebe1a8aa3ee711b0ac85c5e72305c47c
+SHA512: 3d3ddc3fb963d80e6643ddec0610807af7cd18d3d2c14d42438c081d079aeef4704b20c8944c67c4c8744ea5abc08192011263f0636c18c3f3700afa41073f25
+Description: FlowMatriX OS : DOM (carnet en direct et ordres)
+ Application DOM FlowMatriX, reliée à la passerelle par l'API locale.
+
+Package: flowmatrix-dom
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 4
+Depends: flowmatrix-shell (= 0.1.202701011941)
+Filename: pool/main/f/flowmatrix-dom/flowmatrix-dom_0.1.202701011941_amd64.deb
+Size: 962
+MD5sum: dbdde684a060db3a9f0df354aea6024d
+SHA1: fba1e720b8a6c9cd95a3d91ac9eadef81592025e
+SHA256: 2ea64bd0c84671f5a420597af3ef4641e7d637d458fc293815657adfff9d09a3
+SHA512: 87179aa2fb4d9479b0eeb8a3b3d9af806d171c0ef9e37b3346f7acc65c77ab5e84e72936db3abf269c9b0d4cc7a64108f9901fc72240a76f4e0e65725c03dcf8
+Description: FlowMatriX OS : ancien DOM, paquet vide
+ Vide : DOM Pro, dans flowmatrix-shell, remplace le premier DOM. Peut être supprimé.
+
+Package: flowmatrix-dom
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 4
+Depends: flowmatrix-shell (= 0.1.202701021300)
+Filename: pool/main/f/flowmatrix-dom/flowmatrix-dom_0.1.202701021300_amd64.deb
+Size: 960
+MD5sum: 891297e0403ba7f32191bf3d372d8156
+SHA1: 0637f3b84686fbb58a0ea699a266cbd900cf3177
+SHA256: 0031022aec9239dd151a1762b9d1ec65950d07f8b340a4022151d8b5237911c3
+SHA512: 846e88c7b1a1b6e1163dd49cada3d6ad98df32d43b30c7e287f1efc3510237767b80feec0fb1304d658b90049ca6fc9960b6fec6ac8b4acbe300d3a4a0de3c3d
+Description: FlowMatriX OS : ancien DOM, paquet vide
+ Vide : DOM Pro, dans flowmatrix-shell, remplace le premier DOM. Peut être supprimé.
+
+Package: flowmatrix-engine
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 232
+Depends: flowmatrix-runtime (= 0.1.202701011640), tzdata
+Recommends: flowmatrix-gateway, flowmatrix-signals
+Filename: pool/main/f/flowmatrix-engine/flowmatrix-engine_0.1.202701011640_amd64.deb
+Size: 90016
+MD5sum: fba1fc6d07d96b1427308d0c1a33b139
+SHA1: 1e4fbef788dd7a98702f500b9cc6695732a2ba02
+SHA256: 0427e67249f89927e47b19ba073212fd30b0995b00bbe6d462779d14c6f6ae59
+SHA512: 13d6bae0b574619fc8d7cdddb9015a705101bb29727c4f4016f44d130032e463ba83751571bdca6c3a6596c6809bbcdb911e384fc6349a382ae1a9b15b332ba4
+Description: FlowMatriX OS : moteur d'indicateurs
+ Service fmx-engine : calcule les indicateurs des graphiques à partir des bougies de la passerelle. Démarré par la première fenêtre qui en a besoin, arrêté quand plus personne ne le lit. Aucun accès aux comptes ni aux ordres, aucun port réseau.
+
+Package: flowmatrix-engine
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 232
+Depends: flowmatrix-runtime (= 0.1.202701011941), tzdata
+Recommends: flowmatrix-gateway, flowmatrix-signals
+Filename: pool/main/f/flowmatrix-engine/flowmatrix-engine_0.1.202701011941_amd64.deb
+Size: 90018
+MD5sum: e0601c23a65fc45799ed4852d9742a85
+SHA1: 9ceffc23f701b5d3fc35bafd3ec53e3ad654ee21
+SHA256: 1a78beb827f306a235bb0ec19d7b62baf58657d1d6d7c9d2fa875b229ea27c58
+SHA512: de084ec30158a61e0f0036cd0ac96aef40981815798da30fde0c6c396aed6ce4c0f5ea4034e69c21e4769f2b12bf2048832121787b7e2232687bf626e3c1e712
+Description: FlowMatriX OS : moteur d'indicateurs
+ Service fmx-engine : calcule les indicateurs des graphiques à partir des bougies de la passerelle. Démarré par la première fenêtre qui en a besoin, arrêté quand plus personne ne le lit. Aucun accès aux comptes ni aux ordres, aucun port réseau.
+
+Package: flowmatrix-engine
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 232
+Depends: flowmatrix-runtime (= 0.1.202701021300), tzdata
+Recommends: flowmatrix-gateway, flowmatrix-signals
+Filename: pool/main/f/flowmatrix-engine/flowmatrix-engine_0.1.202701021300_amd64.deb
+Size: 90016
+MD5sum: 95511929d71cf56b587f917417794e95
+SHA1: 76a0d6fe6d4c17bc11753251b9da965c9396d4ad
+SHA256: 7c02d09fc28a79992b2ffc5014e432a97ad2dad812e7ef30633b97340afb1ed9
+SHA512: 46cb4b339b7205617a4f237d71e3c50c529414cbf89e758f2e1d5edcc76749addd473ba060a11f0b2384b19cb0d44df0b4c9c0e329e6de978664d84a3cd75590
+Description: FlowMatriX OS : moteur d'indicateurs
+ Service fmx-engine : calcule les indicateurs des graphiques à partir des bougies de la passerelle. Démarré par la première fenêtre qui en a besoin, arrêté quand plus personne ne le lit. Aucun accès aux comptes ni aux ordres, aucun port réseau.
+
+Package: flowmatrix-firewall
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: nftables, systemd
+Filename: pool/main/f/flowmatrix-firewall/flowmatrix-firewall_0.1.202701011640_all.deb
+Size: 2886
+MD5sum: 2eb6ce349710a2e343d329a12ef8e35d
+SHA1: 5dd96ca94543595c192b1f156cf41277b205fcfa
+SHA256: dfbde52d00ed0d7ebcbabb8814c200c6c5556a40e23b8b38910d976f8d665532
+SHA512: 44db6862985ff55ee84b622e691627966eba93e35884a9f7a5fd4818944594c8e813d9c74d47339d1650ea49e979258e3533d33b248dc2175f256c6635285120
+Description: FlowMatriX OS : pare-feu
+ Refuse toute connexion entrante, laisse passer tout ce qui sort. Une table nftables à part, chargée avant le réseau.
+
+Package: flowmatrix-firewall
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: nftables, systemd
+Filename: pool/main/f/flowmatrix-firewall/flowmatrix-firewall_0.1.202701011941_all.deb
+Size: 2882
+MD5sum: e03898ab7fa654f55b7b4442dd48d31e
+SHA1: b935c52db6d5076f3b84913b1f230c7efa9bce34
+SHA256: f7ec9ace2bf9bde51033e7eb46a04871c395edb622b87f620b2b4361b620b26c
+SHA512: 49f465afa2317763474e76f59fc9afc1ee6169508b63819ce0e63d86996652b25fd92040b1ad06219f5228457c3e79675cb701f4bfa0f64b90985ef22cb11399
+Description: FlowMatriX OS : pare-feu
+ Refuse toute connexion entrante, laisse passer tout ce qui sort. Une table nftables à part, chargée avant le réseau.
+
+Package: flowmatrix-firewall
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 16
+Depends: nftables, systemd
+Filename: pool/main/f/flowmatrix-firewall/flowmatrix-firewall_0.1.202701021300_all.deb
+Size: 2884
+MD5sum: b82502ff51af7cd4fa9e58195c370022
+SHA1: cbb657da3c45a0ca1835d07f812b2eb0021bc3d1
+SHA256: 887cd04f36525a6d219409a6d085e2fa6c482510be3cc9cbca055817fd5e874f
+SHA512: c8dd759c242cb70cfef6ada81da3b02be5f5d8eb0ed2262f5d5d7626aa1832f1c28bd8d24a779334db439f9b5172e7d97c1852629fb8cb87498e35375423e05d
+Description: FlowMatriX OS : pare-feu
+ Refuse toute connexion entrante, laisse passer tout ce qui sort. Une table nftables à part, chargée avant le réseau.
+
+Package: flowmatrix-fmxdock
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 592
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-fmxdock/flowmatrix-fmxdock_0.1.202701011640_amd64.deb
+Size: 245998
+MD5sum: e4e992b829f719a4a6a151902952e683
+SHA1: 788b8f5f6a94960191378d0a3b2a341e19ae9ed0
+SHA256: a47b8eb3d2622d5f4579c04b679c6fb153998ad430766820401e533d9f1d554e
+SHA512: 73f95fc90a3821673c31b7753f5083aed8fac905e85903e066744408321e26dbeaa10f58bc01ba2882dd4004fcb0b86da9991083911f95df956668a519044729
+Description: FlowMatriX OS : docking des fenêtres (plugin Hyprland)
+ Docking de FlowMatriX OS (D14), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-fmxdock
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 592
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-fmxdock/flowmatrix-fmxdock_0.1.202701011941_amd64.deb
+Size: 246014
+MD5sum: 3298a46ebe964289fe1301f56aec927d
+SHA1: 4b2770ee5acc65aa305388e6423fbbaec1d7e66f
+SHA256: 358a4157e2a75e62d9bd50593aff18da56e4b71dafa2f75684b038c13dbec2e0
+SHA512: 55e00b90390372ada124cbfd627733c17b0ba5855ab530688afd4f58306b58a1cdc699bf9391271de4492f22b357a11d17e117e99aabed06b654dad1c2266cce
+Description: FlowMatriX OS : docking des fenêtres (plugin Hyprland)
+ Docking de FlowMatriX OS (D14), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-fmxdock
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 592
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-fmxdock/flowmatrix-fmxdock_0.1.202701021300_amd64.deb
+Size: 246016
+MD5sum: 9dbdcdac01ac886d1628b36c43312001
+SHA1: 7b7c2a9fb4c19daaa6e51f8f0c82beab44b8a935
+SHA256: 9cebef66d872a8891f76e367d2fe885fe2305c42f674a498e2ded971fa99d75f
+SHA512: 68f710e67d17c38d36a2b2679b51e3c9d185280741260ecb024aaedf243c4d3c1820702c10d3bc04f8d1282b47a6471ee2de302db6a6f884bdfee12d9072b4b5
+Description: FlowMatriX OS : docking des fenêtres (plugin Hyprland)
+ Docking de FlowMatriX OS (D14), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-gateway
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 652
+Depends: flowmatrix-runtime (= 0.1.202701011640), tzdata, systemd, btrfs-progs, util-linux, procps, passwd, tar, libssl3t64 (>= 3.2), libpam-runtime, libpam-modules
+Filename: pool/main/f/flowmatrix-gateway/flowmatrix-gateway_0.1.202701011640_amd64.deb
+Size: 235150
+MD5sum: d1ba6987d113605e958d71d3928b4efd
+SHA1: 60822842e4638c58ee1551fc61f94f67e6b0d59b
+SHA256: ecc6840a4fcb688199ab18010bd5d17ddeb9b39a0a1dc884d57fbe9bc185b6ac
+SHA512: 6c497af3149308f8f29dd262835dee3efc25e5b8315f147cd927a251fc0b799da71c5fc2273d00b64611794ff67afd1e950b41ae02d10c0daf60d79a48459372
+Description: FlowMatriX OS : passerelle et API locale v1
+ Service système fmx-gateway, sous un compte à part, lancé avec le PC. Il tient le garde-fou de risque et sa mémoire, hors de portée des applications. API sur un socket Unix réservé au groupe fmx-trading, aucun port réseau. Aucune connexion au marché au démarrage (D16).
+
+Package: flowmatrix-gateway
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 652
+Depends: flowmatrix-runtime (= 0.1.202701011941), tzdata, systemd, btrfs-progs, util-linux, procps, passwd, tar, libssl3t64 (>= 3.2), libpam-runtime, libpam-modules
+Filename: pool/main/f/flowmatrix-gateway/flowmatrix-gateway_0.1.202701011941_amd64.deb
+Size: 235136
+MD5sum: fae34d28ed953c9e8433370306d8c703
+SHA1: de826a121270f6550e94bb13f141e783d2c0b5e4
+SHA256: e05b7afad45ec3a691edc35d4b357ea5d130829169ca9f711ce000deff510de2
+SHA512: fbabbd667dbd5c6849cb0bc16d772294dbcac42e4174bd7ea041f84b911906962984e9adcf685add6b4751b0dfb35fcb6f43889e6f7c308583edc7e616e3300c
+Description: FlowMatriX OS : passerelle et API locale v1
+ Service système fmx-gateway, sous un compte à part, lancé avec le PC. Il tient le garde-fou de risque et sa mémoire, hors de portée des applications. API sur un socket Unix réservé au groupe fmx-trading, aucun port réseau. Aucune connexion au marché au démarrage (D16).
+
+Package: flowmatrix-gateway
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 664
+Depends: flowmatrix-runtime (= 0.1.202701021300), tzdata, systemd, btrfs-progs, util-linux, procps, passwd, tar, libssl3t64 (>= 3.2), libpam-runtime, libpam-modules
+Filename: pool/main/f/flowmatrix-gateway/flowmatrix-gateway_0.1.202701021300_amd64.deb
+Size: 239784
+MD5sum: 34e2c5f94ec95b2b2d664c44b73ecd19
+SHA1: 43acda517c3fcd3bf649348ad1426b8250390e55
+SHA256: 2d47949a944aa9f24675d4684e7edf61fc5e20a531cd72f1b4173d22ba1e4828
+SHA512: b1d48cbc34d7ebb98549f2e120688f17b78bcbd2f30fee3dd9e457ac7709593fdc36094da8b7ab772f6879a207981b5a2b39d8470da8434821f01a114f579a9c
+Description: FlowMatriX OS : passerelle et API locale v1
+ Service système fmx-gateway, sous un compte à part, lancé avec le PC. Il tient le garde-fou de risque et sa mémoire, hors de portée des applications. API sur un socket Unix réservé au groupe fmx-trading, aucun port réseau. Aucune connexion au marché au démarrage (D16).
+
+Package: flowmatrix-greeter
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 24
+Depends: flowmatrix-shell (= 0.1.202701011640), greetd, hyprland, systemd
+Filename: pool/main/f/flowmatrix-greeter/flowmatrix-greeter_0.1.202701011640_all.deb
+Size: 3338
+MD5sum: 19ddd3af461eb287331d8e7efc9e7627
+SHA1: f6a16a151a78787149f263458e1e85a2cbdd25c7
+SHA256: c31ec89c249c8cc03e588d01b91f24ebf18104c65746a189831b00499327dc1d
+SHA512: c3316fb6f00382354c050dd4d172b65617ea1af83c597588aba2b25a232d9c073b85db8d03576b00ff55e8d878dd744d5e52ddae6ececf7408b3871d6fb3a665
+Description: FlowMatriX OS : écran de connexion
+ Écran de connexion FlowMatriX au démarrage (greetd), actif au prochain démarrage. Secours : écran texte si l'écran graphique ne démarre pas, console par Ctrl+Alt+F1 ou F2.
+
+Package: flowmatrix-greeter
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 24
+Depends: flowmatrix-shell (= 0.1.202701011941), greetd, hyprland, systemd
+Filename: pool/main/f/flowmatrix-greeter/flowmatrix-greeter_0.1.202701011941_all.deb
+Size: 3334
+MD5sum: 427f0b43c95547cf4a925c5a509c3fc6
+SHA1: 9152952ddd54f2a353ce003715f956ea63abff22
+SHA256: 6ae810baea49069601debf67448e08a821ab3f05e09e3c3f9939ec42acf04291
+SHA512: d51156a3f34c8968e4aa49a1db7c4b494f861f4c4f931548c61b80e020bd94c324afe596dd5ae3b7add801e713370cd2c56e3431e192685de14bdf876ebca325
+Description: FlowMatriX OS : écran de connexion
+ Écran de connexion FlowMatriX au démarrage (greetd), actif au prochain démarrage. Secours : écran texte si l'écran graphique ne démarre pas, console par Ctrl+Alt+F1 ou F2.
+
+Package: flowmatrix-greeter
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 24
+Depends: flowmatrix-shell (= 0.1.202701021300), greetd, hyprland, systemd
+Filename: pool/main/f/flowmatrix-greeter/flowmatrix-greeter_0.1.202701021300_all.deb
+Size: 3336
+MD5sum: 888d50fd7fed6e303e3bb96eea351e93
+SHA1: feb7cc827b4ff48a757c6eb8e832000eeb88330a
+SHA256: 9a7faaa7077a5fd8ae913e8f1f792b784524051556280cf642dd8d2af40fff60
+SHA512: 5915969f57ff9bd053be7733dc9a3b318dfb45c14ee76d0ede1804c224b01fb2933b39c1c97306566d4c227ce04081f857f11392603366b5fce4af32a7d86296
+Description: FlowMatriX OS : écran de connexion
+ Écran de connexion FlowMatriX au démarrage (greetd), actif au prochain démarrage. Secours : écran texte si l'écran graphique ne démarre pas, console par Ctrl+Alt+F1 ou F2.
+
+Package: flowmatrix-hyprbars
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 360
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-hyprbars/flowmatrix-hyprbars_0.1.202701011640_amd64.deb
+Size: 123816
+MD5sum: 59024f6e86fce86ca141d54b67424582
+SHA1: 42674f69ed6bdc147f193a2037d9f3ad10b7d287
+SHA256: a95ac18e0d4cdea81dc1697fa3fea2c48215b86132eceb7ff2cb8f0db3475c7f
+SHA512: 0c3d163e5d33ff8dd357d396e0b72b1ad9be05719812ba5d8f1e54ef0868fb4aa379fa536f042aeae341815e03afdd339e184de3bb8e87fd0cdacc0baf86f7dd
+Description: FlowMatriX OS : barres de titre des fenêtres (plugin Hyprland)
+ Plugin hyprbars (hyprland-plugins, BSD-3-Clause), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-hyprbars
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 360
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-hyprbars/flowmatrix-hyprbars_0.1.202701011941_amd64.deb
+Size: 123816
+MD5sum: 2692a1bf576db6e65530470d39f87646
+SHA1: 30838752af000efda1a4a2775cec9ea4de79d0c9
+SHA256: 99c607393ed0fcfee3441474d2cc3f8c5a15de69fc90a6d04269d094717d387a
+SHA512: b811a2e656e81c4095c3c6069f2fddef64dafb8a8ed1e855d203b575c837dcbfc65b17b8ee52315de6ee3aa61949c00f3e3c988331f2e3c9bd7e8db709ea8566
+Description: FlowMatriX OS : barres de titre des fenêtres (plugin Hyprland)
+ Plugin hyprbars (hyprland-plugins, BSD-3-Clause), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-hyprbars
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 360
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/f/flowmatrix-hyprbars/flowmatrix-hyprbars_0.1.202701021300_amd64.deb
+Size: 123816
+MD5sum: 441451aeb4b506372a68369a22013261
+SHA1: e51608e99c2ab192d9a4dff245b0180051139719
+SHA256: 73c25078df5f710969807196bbfbd9e7a5a0e6708ea0d61f2c91909b5fe91c2e
+SHA512: 683564bbc434a54c5c0c27b90ed3b79a54921e2b9296caf3a1e8be7887db80a768daa79a2e21e85d0c3e7ced74ef52fa6c34b3cb9e77535ad3dc7441664a100e
+Description: FlowMatriX OS : barres de titre des fenêtres (plugin Hyprland)
+ Plugin hyprbars (hyprland-plugins, BSD-3-Clause), compilé pour Hyprland 0.55.2+ds-1~bpo13+1 exactement.
+
+Package: flowmatrix-os
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 4
+Depends: flowmatrix-depot (= 0.1.202701011640), flowmatrix-updater (= 0.1.202701011640), flowmatrix-firewall (= 0.1.202701011640), flowmatrix-shell (= 0.1.202701011640), flowmatrix-fmxdock (= 0.1.202701011640), flowmatrix-hyprbars (= 0.1.202701011640), flowmatrix-gateway (= 0.1.202701011640), flowmatrix-connector-ouinex (= 0.1.202701011640), flowmatrix-engine (= 0.1.202701011640), flowmatrix-signals (= 0.1.202701011640), flowmatrix-ai (= 0.1.202701011640), flowmatrix-cli (= 0.1.202701011640), flowmatrix-dom (= 0.1.202701011640), flowmatrix-greeter (= 0.1.202701011640), flowmatrix-boot (= 0.1.202701011640), thunar, gvfs, udisks2, tumbler, xdg-user-dirs, mousepad, wf-recorder, slurp, grim, ffmpeg, pipewire-alsa, bluez, libspa-0.2-bluetooth, pci.ids
+Filename: pool/main/f/flowmatrix-os/flowmatrix-os_0.1.202701011640_all.deb
+Size: 1116
+MD5sum: 8725ff7af2bb1742186bd8847962c71b
+SHA1: 87c70fa5426b82f1c0158e055ebd1e4fed5e29dd
+SHA256: c0c83a086a67db8cef6d54ae76d813f911810b5ebb833a82c404f95e3ec7004f
+SHA512: 23aaed36ae9afc63a97cd8f43bb753a95bcc7aa36239df6fa95dc79a7975b0b8eeb3a3b182c9791d18df9c1b1c58776a02a57652b8eb70815cb0696b5cd8f777
+Description: FlowMatriX OS : tous les composants FlowMatriX
+ Installe et met à jour ensemble tous les composants FlowMatriX.
+
+Package: flowmatrix-os
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 8
+Depends: flowmatrix-depot (= 0.1.202701011941), flowmatrix-updater (= 0.1.202701011941), flowmatrix-firewall (= 0.1.202701011941), flowmatrix-shell (= 0.1.202701011941), flowmatrix-fmxdock (= 0.1.202701011941), flowmatrix-hyprbars (= 0.1.202701011941), flowmatrix-gateway (= 0.1.202701011941), flowmatrix-connector-ouinex (= 0.1.202701011941), flowmatrix-engine (= 0.1.202701011941), flowmatrix-signals (= 0.1.202701011941), flowmatrix-ai (= 0.1.202701011941), flowmatrix-cli (= 0.1.202701011941), flowmatrix-greeter (= 0.1.202701011941), flowmatrix-boot (= 0.1.202701011941), thunar, gvfs, udisks2, tumbler, xdg-user-dirs, mousepad, wf-recorder, slurp, grim, ffmpeg, pipewire-alsa, bluez, libspa-0.2-bluetooth, pci.ids
+Filename: pool/main/f/flowmatrix-os/flowmatrix-os_0.1.202701011941_all.deb
+Size: 2818
+MD5sum: c42d3f9291543da74b30f595bd88ed24
+SHA1: a6acdb455b3e40577609018b33df37b0283d655c
+SHA256: 7af0a9be4de3fe12d2d0a7e500d2323090bf7c0192765e1cb771f386076baf9b
+SHA512: 78754827dd336a0c34fb20b2b2c0c2761e9ae5b97889e3a2eb63ebb30d61d88192b14ce60cba6b619eb939dcd7b4e423dc531eea5d14855d47289c6d2db0ade1
+Description: FlowMatriX OS : tous les composants FlowMatriX
+ Installe et met à jour ensemble tous les composants FlowMatriX.
+
+Package: flowmatrix-os
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 12
+Depends: flowmatrix-depot (= 0.1.202701021300), flowmatrix-updater (= 0.1.202701021300), flowmatrix-firewall (= 0.1.202701021300), flowmatrix-shell (= 0.1.202701021300), flowmatrix-fmxdock (= 0.1.202701021300), flowmatrix-hyprbars (= 0.1.202701021300), flowmatrix-gateway (= 0.1.202701021300), flowmatrix-connector-ouinex (= 0.1.202701021300), flowmatrix-engine (= 0.1.202701021300), flowmatrix-signals (= 0.1.202701021300), flowmatrix-ai (= 0.1.202701021300), flowmatrix-cli (= 0.1.202701021300), flowmatrix-greeter (= 0.1.202701021300), flowmatrix-boot (= 0.1.202701021300), thunar, gvfs, udisks2, tumbler, xdg-user-dirs, mousepad, wf-recorder, slurp, grim, ffmpeg, pipewire-alsa, bluez, libspa-0.2-bluetooth, pci.ids
+Filename: pool/main/f/flowmatrix-os/flowmatrix-os_0.1.202701021300_all.deb
+Size: 3424
+MD5sum: e7f8a88e55a286c901d69f8a141d3ff1
+SHA1: 5f9af87d4550dfe7c3f1656df211b9a634fe58a0
+SHA256: 1faee9e987ca21c783fd51756d620c12d936ea0b36b6bfe690b23bb1a64fd78b
+SHA512: 3142a27ce791f874dfea31f211149e3102a101ba3e12a406fa9761dd05585a0f253250b407784d16c47b4df0cffac86fe33ba8a9590d425da0bea3a048d97c05
+Description: FlowMatriX OS : tous les composants FlowMatriX
+ Installe et met à jour ensemble tous les composants FlowMatriX.
+
+Package: flowmatrix-runtime
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 81276
+Depends: libc6, libgcc-s1, libstdc++6, libssl3t64
+Filename: pool/main/f/flowmatrix-runtime/flowmatrix-runtime_0.1.202701011640_amd64.deb
+Size: 32228906
+MD5sum: 8f762ba4708cc179584728ed1246ca4d
+SHA1: 0032865820241f4c532b25a1ab9df6b364b05ca5
+SHA256: c574eb552003d97fcf9c5671a2faf6911283cfb5a9117e07b6f2244a655fea0a
+SHA512: dd0a205e51fd59600c3856323573d6303a500bd5a0caf7dfa763d21b3fc1105aff5f8174f7b6219f97422ef7f5d11fdd8ea2829925ef7b927a0de480a2f2f45f
+Description: FlowMatriX OS : environnement .NET des applications
+ Fichiers .NET communs à la passerelle, à fmx et au DOM, dans /usr/lib/flowmatrix/app.
+
+Package: flowmatrix-runtime
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 81280
+Depends: libc6, libgcc-s1, libstdc++6, libssl3t64
+Filename: pool/main/f/flowmatrix-runtime/flowmatrix-runtime_0.1.202701011941_amd64.deb
+Size: 32224946
+MD5sum: 7642eabefcdc51871f1b6971b345ff39
+SHA1: a5805677a53aa20961517313cfeca7b55b4a96cc
+SHA256: 6646c88ad1e8ed578e6bce725da33868523402a7866dc0f667edd044a4081d59
+SHA512: 16680a85668e1cc228e984b8204fc92504812c4007f8c413e4064270477d232f5d00fc60907d181911e11f110bf028c8027cf3fc0ad2f1454c8056268d7bc1bd
+Description: FlowMatriX OS : environnement .NET des applications
+ Fichiers .NET communs à la passerelle, aux services et à fmx, dans /usr/lib/flowmatrix/app.
+
+Package: flowmatrix-runtime
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 81296
+Depends: libc6, libgcc-s1, libstdc++6, libssl3t64
+Filename: pool/main/f/flowmatrix-runtime/flowmatrix-runtime_0.1.202701021300_amd64.deb
+Size: 32233618
+MD5sum: 80f7e76645f2738667576561ad31aeaf
+SHA1: afaabc97e778426a64e2b416ab1ee30bdff31028
+SHA256: 159b935a58b3bfc3c7fb746973adb10a8297bfd847ae8e23d65f5827e07cb1b4
+SHA512: 4b1b45002ccdf18ee19297d1abd098fe901174b0bb83d3b60d8c4a192fe0fc9f399f56c748f402d30d4164a43b2b35d3e358b4acb57acf45318e2942c3e63307
+Description: FlowMatriX OS : environnement .NET des applications
+ Fichiers .NET communs à la passerelle, aux services et à fmx, dans /usr/lib/flowmatrix/app.
+
+Package: flowmatrix-shell
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 40692
+Depends: libc6, libwayland-client0, libwayland-egl1, libegl1, libxkbcommon0, libfontconfig1, libcairo2, librsvg2-2, libglib2.0-0t64, libglib2.0-bin, wl-clipboard, util-linux, procps, pulseaudio-utils, hyprland, dbus-user-session, tzdata
+Recommends: flowmatrix-engine, flowmatrix-signals, network-manager, pipewire-bin, flowmatrix-fmxdock, flowmatrix-hyprbars
+Filename: pool/main/f/flowmatrix-shell/flowmatrix-shell_0.1.202701011640_amd64.deb
+Size: 23669834
+MD5sum: e696c69e3bba6a3ab94b96f6062aba19
+SHA1: 45e32f55767a6298a4528e771241e52c32c15eb4
+SHA256: 0bd85622de86c6db42213635d511353b6ea69e2748eef85563390b6ae6ad96ec
+SHA512: a1b5b13764e192d08e87f81775f9faad2c0b247cd7fe829a80ba6865e201e372bd9f80d0f04fcfcf6eb63fdec2c81694464d1bc6db0e5706d89532f51a6e6929
+Description: FlowMatriX OS : shell (barre, bureau, menus, notifications)
+ Shell natif Wayland de FlowMatriX OS (D18), service utilisateur fmx-shell, serveur de notifications de la session.
+
+Package: flowmatrix-shell
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 40876
+Depends: libc6, libwayland-client0, libwayland-egl1, libegl1, libxkbcommon0, libfontconfig1, libcairo2, librsvg2-2, libglib2.0-0t64, libglib2.0-bin, wl-clipboard, util-linux, procps, pulseaudio-utils, hyprland, dbus-user-session, tzdata
+Recommends: flowmatrix-engine, flowmatrix-signals, network-manager, pipewire-bin, flowmatrix-fmxdock, flowmatrix-hyprbars
+Filename: pool/main/f/flowmatrix-shell/flowmatrix-shell_0.1.202701011941_amd64.deb
+Size: 23747256
+MD5sum: 94f3a6bf60ba4084da517b4aac16719f
+SHA1: 98b20cfd384690a2b44e4cc9712b3b258ada9fb8
+SHA256: c1b0733f2b269c37b70bceab24d1de49e20103d03d413cc08bc3caedab97c5dd
+SHA512: 23ad2ef059014c2584f265a80e63d6010c1964f7ec4ba426efed7508aadb767f1c2dfbbdea0bea779108a82a4bd37e75a4e45e2dc577fc0c3a44bc3fb40919db
+Description: FlowMatriX OS : shell (barre, bureau, menus, notifications)
+ Shell natif Wayland de FlowMatriX OS (D18), service utilisateur fmx-shell, serveur de notifications de la session.
+
+Package: flowmatrix-shell
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 40968
+Depends: libc6, libwayland-client0, libwayland-egl1, libegl1, libxkbcommon0, libfontconfig1, libcairo2, librsvg2-2, libglib2.0-0t64, libglib2.0-bin, wl-clipboard, util-linux, procps, pulseaudio-utils, hyprland, dbus-user-session, tzdata
+Recommends: flowmatrix-engine, flowmatrix-signals, network-manager, pipewire-bin, flowmatrix-fmxdock, flowmatrix-hyprbars
+Filename: pool/main/f/flowmatrix-shell/flowmatrix-shell_0.1.202701021300_amd64.deb
+Size: 23775206
+MD5sum: 07795ca164678323cf2b248b7a9a3e89
+SHA1: 0428e1067f96cddeb2db23aab70e53b1b59cb44e
+SHA256: 4e6419feb27db9d0266545df148422369e3f27bb39023e80534b18d63044b326
+SHA512: 535dd1988420caa6a0ce50de6cec983cffcf12c18f48e8518fcb97db8ab93b56537e451f627787f2f9948fe3f4dcafb1b4e2cab3d7436f3b9d310addcb95afb5
+Description: FlowMatriX OS : shell (barre, bureau, menus, notifications)
+ Shell natif Wayland de FlowMatriX OS (D18), service utilisateur fmx-shell, serveur de notifications de la session.
+
+Package: flowmatrix-signals
+Architecture: amd64
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 2732
+Depends: libc6
+Filename: pool/main/f/flowmatrix-signals/flowmatrix-signals_0.1.202701011640_amd64.deb
+Size: 1235086
+MD5sum: 3a3305009e5e6b71de6bd0a3bf50d8c0
+SHA1: c24dff1474690ed5ebc81129b261a7fc59f8e474
+SHA256: 2a6d6e5a3017cf3d72f8f7518e1618c2f9ea2de88acafca982f077ac8a417475
+SHA512: ff520312cbc9b785cf4ff43d4d78568c9d83da16853e94de5fc05d09ab78ed518ff91b2e48b443926569b7dfe6aa65b647a41ada5e205a987ce9557d173d8d02
+Description: FlowMatriX OS : blocs de l'Atelier d'indicateurs
+ Liste des blocs de l'Atelier et indicateurs de l'OS en diagramme, dans /usr/share/flowmatrix/modules/signals, et programme fmx-signals qui calcule ces diagrammes, lancé par le moteur d'indicateurs. Module propriétaire de FlowMatriX, distinct des programmes libres qui s'en servent.
+
+Package: flowmatrix-signals
+Architecture: amd64
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 2732
+Depends: libc6
+Filename: pool/main/f/flowmatrix-signals/flowmatrix-signals_0.1.202701011941_amd64.deb
+Size: 1235082
+MD5sum: bb3ab31c71a9ef46933ad58f05fd1597
+SHA1: d82bf37d63d4582ee1814537fea7159d59b6d9ee
+SHA256: 34cf636db5ce76aab6e5472741908beb08a14afb1b7fb53edeb3d04d0dde7106
+SHA512: ee182c6eb89082d2938b83e4757e3a00da31bd370eae491948e7b02e086e5240768e10f57032cba2436bb7368908dd56a19fafe80be723356207f78df0130263
+Description: FlowMatriX OS : blocs de l'Atelier d'indicateurs
+ Liste des blocs de l'Atelier et indicateurs de l'OS en diagramme, dans /usr/share/flowmatrix/modules/signals, et programme fmx-signals qui calcule ces diagrammes, lancé par le moteur d'indicateurs. Module propriétaire de FlowMatriX, distinct des programmes libres qui s'en servent.
+
+Package: flowmatrix-signals
+Architecture: amd64
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 2732
+Depends: libc6
+Filename: pool/main/f/flowmatrix-signals/flowmatrix-signals_0.1.202701021300_amd64.deb
+Size: 1235088
+MD5sum: 3ccc471c0f2cc833230ac055eb1e5577
+SHA1: 4d0b1075147e81dd8bf1031abefd9d5df196088f
+SHA256: 18baee61d99c823c9efb625467d7a12de8c9058beff47a53b4844bd4d73842e6
+SHA512: 0d6af6da3f3934741631f9b775607cca9ff7ad9bd32e0151b6718172a774807dc7c3a0719af4871e8c05944a9a70376d08fbe970daf912a9a255a58f87bc8fbe
+Description: FlowMatriX OS : blocs de l'Atelier d'indicateurs
+ Liste des blocs de l'Atelier et indicateurs de l'OS en diagramme, dans /usr/share/flowmatrix/modules/signals, et programme fmx-signals qui calcule ces diagrammes, lancé par le moteur d'indicateurs. Module propriétaire de FlowMatriX, distinct des programmes libres qui s'en servent.
+
+Package: flowmatrix-updater
+Architecture: all
+Version: 0.1.202701011640
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 56
+Depends: apt, btrfs-progs, systemd, tar, util-linux, procps, flowmatrix-depot
+Filename: pool/main/f/flowmatrix-updater/flowmatrix-updater_0.1.202701011640_all.deb
+Size: 11698
+MD5sum: d6a30abc4637ffe11908ab00ba278215
+SHA1: 651b5991580cd3cf361df78934d58c5976516c4b
+SHA256: 534acb9dcec67bb1b8a0f42dbe42d063143aabf9d0ae2206749947483c57a3b7
+SHA512: c2956fd1c3411ed1fb4549983f392fd3ad2b934241b3b2df6988d5d5c7bd57351c3184e74fe3f7090a22c9ca0ea9870b435b088046330532c16cf840871c29ce
+Description: FlowMatriX OS : mises à jour automatiques hors séance
+ Chaque nuit, hors séance (aucune app de trading ni position ouverte), prend un instantané btrfs, installe les mises à jour, contrôle le système et revient en arrière en cas d'échec. Mode manuel en option. Réglages : /etc/flowmatrix/updates.conf.
+
+Package: flowmatrix-updater
+Architecture: all
+Version: 0.1.202701011941
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 56
+Depends: apt, btrfs-progs, systemd, tar, util-linux, procps, flowmatrix-depot
+Filename: pool/main/f/flowmatrix-updater/flowmatrix-updater_0.1.202701011941_all.deb
+Size: 12132
+MD5sum: f52cfc3bcbd7fab7df53752f6594abc1
+SHA1: a9ad2c24869ba3c971f5dfeea27436ebc61ec968
+SHA256: 74e6e6112dd9b040047617a54592bb5afff3b1386c9a57fcaa9c4cccb672c75c
+SHA512: a88870c2a2b40d8e21b5237c4edb5eb6adbb3c341cc4927d6ccd93959f837d9047d123a32eb0c1ed6671bc1a997e3aaa8b806f9c8fc90ee856d1a7a0de4be3ec
+Description: FlowMatriX OS : mises à jour automatiques hors séance
+ Chaque nuit, hors séance (aucune app de trading ni position ouverte), prend un instantané btrfs, installe les mises à jour, contrôle le système et revient en arrière en cas d'échec. Mode manuel en option. Réglages : /etc/flowmatrix/updates.conf.
+
+Package: flowmatrix-updater
+Architecture: all
+Version: 0.1.202701021300
+Priority: optional
+Section: misc
+Maintainer: FlowMatriX Research <https://github.com/FlowMatriX-Research>
+Installed-Size: 56
+Depends: apt, btrfs-progs, systemd, tar, util-linux, procps, flowmatrix-depot
+Filename: pool/main/f/flowmatrix-updater/flowmatrix-updater_0.1.202701021300_all.deb
+Size: 12136
+MD5sum: ca674ebff77c1b6d19844383448261e6
+SHA1: 19723e1398c8b29c8021aca18b58d59bae2a8951
+SHA256: 47e9b845e8f106886b8a98dda1e71cce8c4b1d931f8dc2d111fd3cd3a053e3b2
+SHA512: a7c03a25d9305458cfb79d1f7d9b42f75e381ad7e6acbaec2753233f971eefb09521da938945a8ee372c7aed9d2ddb685973debcf8ea0eb9097ca5b7ff35b069
+Description: FlowMatriX OS : mises à jour automatiques hors séance
+ Chaque nuit, hors séance (aucune app de trading ni position ouverte), prend un instantané btrfs, installe les mises à jour, contrôle le système et revient en arrière en cas d'échec. Mode manuel en option. Réglages : /etc/flowmatrix/updates.conf.
+
